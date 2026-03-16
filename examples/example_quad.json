@@ -1,0 +1,51 @@
+{
+  "name": "Example Quad Lens",
+  "z_lens": 0.35,
+  "z_source": 1.8,
+  "images": {
+    "A": {
+      "ra": 149.9994729,
+      "dec": 34.9998934,
+      "uncertainty": 0.3,
+      "pa": 156.6,
+      "axis_ratio": 2.59,
+      "parity": -1
+    },
+    "B": {
+      "ra": 149.9996625,
+      "dec": 35.0005426,
+      "uncertainty": 0.3,
+      "pa": 68.4,
+      "axis_ratio": 3.17,
+      "parity": 1
+    },
+    "C": {
+      "ra": 150.0004307,
+      "dec": 34.9993478,
+      "uncertainty": 0.3,
+      "pa": 55.5,
+      "axis_ratio": 2.67,
+      "parity": 1
+    },
+    "D": {
+      "ra": 150.0004835,
+      "dec": 35.0003089,
+      "uncertainty": 0.3,
+      "pa": 145.7,
+      "axis_ratio": 2.11,
+      "parity": -1
+    }
+  },
+  "pa_uncertainty": 15.0,
+  "axis_ratio_uncertainty": 0.5,
+  "flux_ratios": [
+    {
+      "images": ["A", "B"],
+      "ratio": 0.5
+    },
+    {
+      "images": ["C", "B"],
+      "ratio": 0.8
+    }
+  ]
+}

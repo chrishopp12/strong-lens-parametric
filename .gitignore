@@ -1,0 +1,13 @@
+__pycache__/
+*.pyc
+*.pyo
+.DS_Store
+
+# Output files from fitting
+*.png
+corner.png
+chains.png
+lens_model.png
+
+# User system definitions (private data)
+systems/
