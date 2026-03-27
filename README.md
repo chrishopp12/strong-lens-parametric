@@ -18,7 +18,7 @@ No package installation needed for `slens` itself -- just clone the repository a
 ## Architecture
 
 ```
-strong_lensing/
+strong_lensing_parametric/
     slens/                  # the library
         __init__.py         # public API
         profiles.py         # SIS, SIE, PIEMD, NFW, EllipticalNFW, ExternalShear
