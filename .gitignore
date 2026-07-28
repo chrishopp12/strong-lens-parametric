@@ -11,3 +11,8 @@ lens_model.png
 
 # User system definitions (private data)
 systems/
+
+# Per-project working notes, local only. The glob also covers the
+# "CLAUDE 2.md" conflict copies a syncing filesystem leaves behind.
+CLAUDE*.md
+session_log*.md
